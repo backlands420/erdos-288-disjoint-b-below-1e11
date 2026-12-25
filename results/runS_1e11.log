@@ -1,0 +1,7 @@
+checkpoints ready, mmax=26
+step A done: 716 raw candidates
+B=100000000000 raw=716 strict=716 lemma=0 ambiguous=0 heavy=0 survivors=0 max_kmax=6.83154e+10 total_k=213341492880
+
+real	355m13.681s
+user	627m3.508s
+sys	0m5.531s
